@@ -1,4 +1,4 @@
-## OpenCV3.4.2とOpenCV_contribのダウンロード
+## 1, OpenCV3.4.2とOpenCV_contribのソースをダウンロード
 
 ### 準備
 
@@ -26,7 +26,7 @@ gitからcloneするか，下記のリンクから`wget`などでダウンロー
 [opencv_contrib-3.4.2](https://github.com/opencv/opencv_contrib/releases/tag/3.4.2)
 
 
-## ビルド
+## 2, ビルド
 
 ### cmakeのオプション
 ```
