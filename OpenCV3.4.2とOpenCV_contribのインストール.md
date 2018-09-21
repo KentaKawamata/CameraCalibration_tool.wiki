@@ -1,5 +1,7 @@
 ## OpenCV3.4.2とOpenCV_contribのダウンロード
 
+### 準備
+
 ```
 $ sudo apt-get update
 $ sudo apt-get upgrade
@@ -16,6 +18,11 @@ $ cd
 $ mkdir Sources
 ```
 
+### ソースのダウンロード
+gitからcloneするか，下記のリンクから`wget`などでダウンロードするも良し．
+
+[opencv-3.4.2](https://github.com/opencv/opencv/releases/tag/3.4.2)
+[opencv_contrib-3.4.2](https://github.com/opencv/opencv_contrib/releases/tag/3.4.2)
 
 
 ## ビルド
