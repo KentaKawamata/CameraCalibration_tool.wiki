@@ -16,12 +16,13 @@ $ sudo apt-get install python-dev python-numpy libtbb2 libtbb-dev libjpeg-dev li
 ```
 $ cd 
 $ mkdir Sources
+$ cd ./Sources
 ```
 
 ### ソースのダウンロード
 gitからcloneするか，下記のリンクから`wget`などでダウンロードするも良し．
 
-[opencv-3.4.2](https://github.com/opencv/opencv/releases/tag/3.4.2)
+[opencv-3.4.2](https://github.com/opencv/opencv/releases/tag/3.4.2)  
 [opencv_contrib-3.4.2](https://github.com/opencv/opencv_contrib/releases/tag/3.4.2)
 
 
