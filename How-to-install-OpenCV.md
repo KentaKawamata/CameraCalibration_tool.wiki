@@ -1,3 +1,14 @@
+## 想定している環境
+
+|||
+|:--:|:--:|
+|Ubuntu|16.04LTS|
+|kernel|Linux ubuntu 4.15.0-34-generic|
+|C++|C++14|
+|コンパイラ|g++5.4.0|
+
+clang++にてOpenCVのビルドを行うと大量のエラーに見舞われたため諦めた．
+
 ## 1, OpenCV3.4.2とOpenCV_contribのソースをダウンロード
 
 ### 準備
