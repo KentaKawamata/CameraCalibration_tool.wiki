@@ -6,7 +6,7 @@
 |kernel|Linux ubuntu 4.15.0-34-generic|
 |C++|C++14|
 |コンパイラ|g++5.4.0|
-|cmake|cmake3.10.2|
+|cmake|cmake3.12.2|
 
 clang++にてOpenCVのビルドを行った場合，大量のエラーに見舞われたため諦めた．
 
